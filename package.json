@@ -1,0 +1,8 @@
+{
+  "name": "syncboard",
+  "version": "1.0.0",
+  "description": "Lienzo colaborativo en tiempo real (Node.js, ws, RxJS, FCIS)",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "test": "node --test test/core.test.js" },
+  "dependencies": { "rxjs": "^7.8.1", "ws": "^8.18.0" }
+}
