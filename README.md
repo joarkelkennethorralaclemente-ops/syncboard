@@ -37,9 +37,9 @@ Al (re)conectar el cliente envía `join` y recibe `snapshot` con el lienzo vigen
 ## Uso de IA
 Se usó Claude como apoyo para generar la conectividad desde un dispositivo móvil como para un navegador web. 
 
-| Prueba | Resultado esperado | Resultado obtenido | Captura |
-|---|---|---|---|
-| Sincronización entre 4 dispositivos | Trazo visible al instante | ✅ | <img width="918" height="303" alt="image" src="https://github.com/user-attachments/assets/217b16a6-f871-4b3a-925b-ae191fa450eb" />
-|
-| Conflicto (mover igual nota) | Gana la última, aviso ⚠ | ✅ | <img width="517" height="469" alt="image" src="https://github.com/user-attachments/assets/8a0aedc1-4557-43b1-82ce-71a91d82916b" />
- |
+### Evidencias
+**Sincronización entre 4 dispositivos**
+<img width="600" alt="Sincronización entre 4 dispositivos" src="https://github.com/user-attachments/assets/217b16a6-f871-4b3a-925b-ae191fa450eb" />
+
+**Conflicto al mover la misma nota**
+<img width="450" alt="Conflicto al mover la misma nota" src="https://github.com/user-attachments/assets/8a0aedc1-4557-43b1-82ce-71a91d82916b" />
