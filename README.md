@@ -14,7 +14,7 @@ npm test           # pruebas del núcleo funcional
 ```bash
 cloudflared tunnel --url http://localhost:3000
 ```
-Abre la URL `https://....trycloudflare.com` desde otro dispositivo (el cliente usa `wss://` automáticamente). Prueba: dibujar desde ambos, desconectar un cliente (modo avión) y reconectar para ver el estado recuperado. Pasos y resultados: _(completar con capturas)_.
+Abre la URL `https://....trycloudflare.com` desde otro dispositivo (el cliente usa `wss://` automáticamente). Prueba: dibujar desde ambos, desconectar un cliente (modo avión) y reconectar para ver el estado recuperado. Enlace para dispositivos móviles (https://packing-possible-knows-wagner.trycloudflare.com).
 
 ## Arquitectura (Functional Core, Imperative Shell)
 ```
