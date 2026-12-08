@@ -35,4 +35,4 @@ Al (re)conectar el cliente envía `join` y recibe `snapshot` con el lienzo vigen
 `npm test` cubre: agregar/mover/eliminar, errores, inmutabilidad, conflictos, aislamiento de salas, presencia y validación de mensajes.
 
 ## Uso de IA
-Se usó Claude como apoyo para generar la estructura inicial del código. _(Completar: qué decisiones revisamos, modificamos y comprendimos nosotros.)_
+Se usó Claude como apoyo para generar la conectividad desde un dispositivo móvil como para un navegador web. 
