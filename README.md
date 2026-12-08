@@ -36,3 +36,9 @@ Al (re)conectar el cliente envía `join` y recibe `snapshot` con el lienzo vigen
 
 ## Uso de IA
 Se usó Claude como apoyo para generar la conectividad desde un dispositivo móvil como para un navegador web. 
+
+| Prueba | Resultado esperado | Resultado obtenido | Captura |
+|---|---|---|---|
+| Sincronización entre 2 dispositivos | Trazo visible al instante | ✅ | img/1.png |
+| Reconexión tras modo avión | Estado recuperado | ✅ | img/2.png |
+| Conflicto (mover igual nota) | Gana la última, aviso ⚠ | ✅ | img/3.png |
